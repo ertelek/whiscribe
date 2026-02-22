@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling>=1.24.2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "whiscribe"
+version = "0.2.0"
+description = "Cross-platform PyQt6 app for audio/video transcription using Whisper."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Your Name", email = "you@example.com" }]
+dependencies = [
+  "PyQt6>=6.6",
+  "platformdirs>=4.2.0",
+  "openai-whisper>=20231117",
+  "numpy>=1.24",
+  "sounddevice>=0.4.6",
+  "soundfile>=0.12.1",
+  "imageio-ffmpeg>=0.4.9",
+  "python-docx>=1.1.2",
+  "reportlab>=4.2.2",
+]
+
+[project.scripts]
+whiscribe = "whiscribe.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/whiscribe"]
