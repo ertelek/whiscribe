@@ -9,7 +9,7 @@ description = "Cross-platform PyQt6 app for audio/video transcription using Whis
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Your Name", email = "you@example.com" }]
+authors = [{ name = "Ertelek Support", email = "contact.ertelek@yahoo.com" }]
 dependencies = [
   "PyQt6>=6.6",
   "platformdirs>=4.2.0",
