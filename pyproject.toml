@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "whiscribe"
-version = "0.2.0"
+version = "0.3.0"
 description = "Cross-platform PyQt6 app for audio/video transcription using Whisper."
 readme = "README.md"
 requires-python = ">=3.10"
